@@ -1,5 +1,5 @@
 local CONFIG = {
-    KEY_LINK = "PASTE_YOUR_WORKINK_LINK",
+    KEY_LINK = "https://work.ink/3gDJ/tsb-fish-ks",
     WORKER_URL = "https://keycheck.disablerchampgithub.workers.dev",
     SAVE_FILE = "mykey.txt",
 }
