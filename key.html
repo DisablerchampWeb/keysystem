@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your key</title>
+<body style="font-family:sans-serif;text-align:center;padding:40px">
+<h2>Your key</h2>
+<p><code id="key"></code></p>
+<button id="copy">Copy</button>
+<script>
+  const token = new URLSearchParams(location.search).get("token");
+  document.getElementById("key").textContent = token || "No key found. Open the key link again.";
+  document.getElementById("copy").onclick = () => {
+    if (token) navigator.clipboard.writeText(token);
+  };
+</script>
+</body>
